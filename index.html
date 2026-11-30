@@ -412,6 +412,7 @@ textarea{min-height:10em;resize:vertical}
 .sl-stars{display:grid;gap:.5em;margin-top:.8em;font-weight:700}.sl-stars>div{display:flex;gap:.5em;align-items:center}.sl-line{flex:1;border-bottom:2px dashed var(--line);min-height:1.4em}
 .sl-crit li{margin:.4em 0}
 
+.sl-pts{position:sticky;bottom:0;z-index:3;box-shadow:0 -6px 10px -6px rgba(0,0,0,.25);display:flex;flex-wrap:wrap;gap:.4em;margin-top:.8em;padding:.3em .5em;border:2px dashed var(--accent);border-radius:.9em;background:var(--surface)}.sl-ptl{flex-basis:100%;font-weight:700;font-size:.7em;color:var(--accent)}.sl-pt{flex:1 1 12em;display:flex;align-items:center;gap:.4em;text-align:left;font:inherit;font-size:.68em;line-height:1.2;padding:.25em .45em;border:2px solid var(--line);border-radius:.7em;background:var(--bg);color:inherit;cursor:pointer}.sl-pt .bx{flex:none;width:1.5em;height:1.5em;border:2px solid var(--line);border-radius:.4em;display:grid;place-items:center;color:transparent;font-weight:800}.sl-pt .tx{flex:1;min-width:0}.sl-pt b{flex:none;color:var(--accent)}.sl-pt[aria-checked=true]{border-color:var(--accent)}.sl-pt[aria-checked=true] .bx{background:var(--accent);border-color:var(--accent);color:var(--bg)}.sl-pttot{font:inherit;font-size:.85em;padding:.25em .7em;border:2px solid var(--accent);border-radius:2em;background:var(--surface);color:inherit;cursor:pointer;white-space:nowrap}.sl-pttot b{color:var(--accent)}.sl-ptsum{display:flex;flex-wrap:wrap;align-items:center;gap:.6em 1em;margin-bottom:.7em;padding:.5em .8em;border:2px solid var(--accent);border-radius:.9em;background:var(--surface);font-size:.9em}
 .sl-lvbar{display:inline-flex;align-items:center;gap:.4em;font-weight:700;font-size:.8em;color:var(--muted)}
 .sl-fl{opacity:.55;font-weight:400}
 .sl-bank{display:flex;flex-wrap:wrap;gap:.4em;align-items:center;border:2px dashed var(--accent);border-radius:.8em;padding:.4em .7em;font-size:.9em}.sl-bank span{background:var(--accent-soft);border-radius:2em;padding:.05em .7em;font-weight:700}
@@ -457,6 +458,7 @@ textarea{min-height:10em;resize:vertical}
 .sl-nbl{display:grid;grid-template-columns:repeat(auto-fit,minmax(18em,1fr));gap:.5em;margin:.5em 0}.sl-nbi{display:flex;gap:.7em;align-items:center;text-align:left;font:inherit;padding:.55em .8em;border:2px solid var(--line);border-radius:1em;background:var(--surface);color:inherit;cursor:pointer}.sl-nbi i{flex:none;width:1.5em;height:1.5em;border:2px solid var(--line);border-radius:.4em;display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:800;color:#fff}.sl-nbi.on{border-color:var(--accent);background:var(--accent-soft)}.sl-nbi.on i{background:var(--accent);border-color:var(--accent)}.sl-nbp{text-align:right;font-size:.9em}
 .tz-root,#tz-root{position:fixed;inset:0;z-index:99999;background:var(--bg);color:var(--fg);display:flex;flex-direction:column}#tz-root .tz-top{display:flex;justify-content:space-between;align-items:center;gap:.6em;padding:.6em 1em;border-bottom:2px solid var(--line);font-size:1.1rem;flex-wrap:wrap}#tz-root .tz-top span{display:flex;gap:.4em}#tz-root .tz-body{flex:1;overflow:auto;padding:1em 1.2em}#tz-root .tmb{font:inherit;font-size:.9rem;padding:.4em .9em;border:2px solid var(--line);border-radius:2em;background:var(--surface);color:inherit;cursor:pointer}#tz-root .tmeta2{opacity:.8;margin:.3em 0 .6em}#tz-root .tbl{width:100%;border-collapse:collapse}#tz-root .tbl th,#tz-root .tbl td{border:1px solid var(--line);padding:.7em .8em;font-size:1em}#tz-root .tbl td[contenteditable]{min-height:3.2em}#tz-root .tmc h3{font-size:1em;margin:0}#tz-root .tmcb{min-height:6em}#tz-root .tmr{display:flex;gap:.5em;flex-wrap:wrap}
 .tzh{display:flex;justify-content:space-between;align-items:center;gap:.5em}.tzh h3{margin:0}.tzb{font:inherit;font-size:.8rem;line-height:1;width:1.9em;height:1.9em;padding:0;border:1px solid var(--line);border-radius:.5em;background:var(--surface);color:inherit;cursor:pointer;opacity:.75}.tzb:hover{opacity:1}
+.frc{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.2;margin:0 .15em;font-size:.95em}.frc>.n{border-bottom:1.5px solid currentColor;padding:0 .25em .05em}.frc>.d{padding:.05em .25em 0}
 .pln td,.pln th{text-align:left;vertical-align:top}.pln td:first-child,.pln th:first-child{text-align:center;width:3.2em}.pln td:nth-child(2){width:42%}.pln th{background:var(--accent-soft)}.pln td[contenteditable]{min-height:1.6em}.tmcn{margin-top:.7em}.tmcb{min-height:4.2em;border-bottom:1px solid var(--line);background:repeating-linear-gradient(transparent 0 1.55em,var(--line) 1.55em calc(1.55em + 1px));line-height:1.55;padding:0 .2em;outline:none}.slplan .tmc{border:0;padding:0;background:none}.slplan h3{font-size:.8em;margin:.2em 0}.slplan .tmeta2{font-size:.72em}.slplan .tmcn{font-size:.85em}.slplan .tbl{font-size:.8em}.slplan .tmb{font:inherit;font-size:.8em;padding:.3em .8em;border:2px solid var(--line);border-radius:2em;background:var(--bg);color:inherit;cursor:pointer}
 .sl-vl{display:flex;flex-direction:column;gap:.7em;min-width:0}.sl-vtw{overflow-x:auto}.sl-vt{width:100%;border-collapse:collapse;font-size:.78em}.sl-vt th,.sl-vt td{border:1px solid var(--line);padding:.3em .5em;text-align:left;vertical-align:top;min-width:2.2em}.sl-vt th{background:var(--accent-soft);font-family:var(--sans);font-size:.85em}.sl-vt td[contenteditable]{min-height:1.6em;outline:none}.sl-vt td[contenteditable]:focus{background:var(--accent-soft)}
 .sl-vis{display:grid;grid-template-columns:minmax(0,1fr) 12.5em;gap:1em;align-items:start}.sl-vis .fig{background:var(--surface);border:2px solid var(--line);border-radius:1em;padding:.6em .8em;display:flex;flex-direction:column;gap:.5em;min-width:0}.sl-vis .fig svg{width:100%;height:auto;max-height:50vh;display:block}.sl-vis .ctls{display:grid;grid-template-columns:repeat(auto-fit,minmax(11em,1fr));gap:.4em .8em}.sl-vis .ctl{display:flex;flex-direction:column;font-size:.8em;gap:.1em}.sl-vis .chips{display:flex;flex-wrap:wrap;gap:.4em}.sl-vis .dgnote{font-size:.85em;opacity:.85}.sl-lk{display:grid;grid-template-columns:1fr;gap:.25em;min-width:0;align-content:start;position:sticky;top:.3em;background:var(--surface);border:1px solid var(--line);border-radius:.8em;padding:.5em}.sl-lk>*{grid-column:1/-1}.sl-lk>.h{grid-column:1/-1}.sl-lk{gap:.25em}.sl-vis .fig svg{max-height:36vh!important}.sl-vis .chips .sl-btn{font-size:.8em;padding:.25em .6em}.sl-lkb{display:flex;align-items:center;gap:.4em;padding:.25em .45em;border:1px solid var(--line);border-radius:.5em;background:var(--surface);color:inherit;text-decoration:none;font-weight:600;font-size:.72em;line-height:1.2;cursor:pointer;text-align:left;font-family:inherit}.sl-lkb:hover{border-color:var(--accent)}.sl-lkb i{font-style:normal;font-size:1.1em}.sl-lkb small{display:block;font-weight:400;opacity:.75}.sl-slot{display:grid;grid-template-columns:1fr 1.4fr auto;gap:.3em;align-items:center}.sl-slot input{min-width:0;font:inherit;font-size:.68em;padding:.35em .5em;border:2px solid var(--line);border-radius:.6em;background:var(--bg);color:inherit}@media(max-width:800px){.sl-vis{grid-template-columns:1fr}}
@@ -3274,6 +3276,18 @@ function slRules(l,t){const ru=S.lg!=='kk',s5=slStage(l,4),s6=slStage(l,5),res=(
 function slLvRow(ru){const x=slX(),a=x.c['lvn0']||0,b=x.c['lvn1']||0,o1=['','1','2','3'],o2=ru?['','остаюсь на ступени','перейду выше','нужна опора ниже']:['','осы сатыда қаламын','жоғарыға өтемін','төменгі тірек керек'];
  return `<div class="sl-lvrow"><span>${ru?'Я работал(а) на ступени:':'Мен жұмыс істеген саты:'}</span><button class="sl-cell sl-cs" data-a="sl-cy-lvn0-4">${a?o1[a]:'＋'}</button><span>${ru?'В следующий раз:':'Келесі жолы:'}</span><button class="sl-cell sl-cl" data-a="sl-cy-lvn1-4">${b?esc(o2[b]):'＋'}</button></div>`}
 /* критерии: само- и взаимооценивание */
+
+/* Баллы-дескрипторы по ходу урока */
+const PTSP=[['disc','map','vis'],['tbw','tbk','tasks'],['map','disc'],['tasks'],['tasks'],['tasks'],['tasks'],['gp1','tasks'],['gp1','tasks'],['tab','gp2','gp1']];
+function ptsMap(){const d=slD(),l=L();if(!d||l.kind==='sor')return {};const o={};
+ PTSP.forEach((c,j)=>{const ty=c.find(x=>d.types.includes(x));if(ty)(o[ty]=o[ty]||[]).push(j)});return o}
+function ptsTxt(s,ru){s=String(s||'');if(/^(формулирует|делает вывод|тұжырымдайды|қорытынды жасайды)/i.test(s))return s.split(':')[0];return s.replace(/\s*\([^()]*(\([^()]*\)[^()]*)*\)\s*$/,'')}
+function ptsCount(){const tk=S.ticks[S.n]||[];return tk.slice(0,10).filter(Boolean).length}
+function slPts(ty){const m=ptsMap()[ty];if(!m||!m.length)return '';const ru=S.lg!=='kk',all=CRG(L()).flatMap(g=>g.d),tk=S.ticks[S.n]||[];
+ return `<div class="sl-pts"><div class="sl-ptl">⭐ ${ru?'Баллы за этот этап: отметьте, когда выполнили':'Осы кезеңнің балдары: орындаған соң белгілеңіз'}</div>${m.map(j=>`<button class="sl-pt" role="checkbox" aria-checked="${!!tk[j]}" data-a="sl-pt-${j}"><span class="bx">✓</span><span class="tx">${esc(ptsTxt(all[j],ru))}</span><b>+1</b></button>`).join('')}</div>`}
+function slPtTot(){const l=L();if(l.kind==='sor')return '';const c=ptsCount(),ru=S.lg!=='kk';return `<button class="sl-pttot" data-a="sl-ptgo" title="${ru?'Мои баллы (к критериям)':'Менің балдарым (критерийлерге)'}">⭐ <b>${c}</b>/10</button>`}
+function slPtSum(){const l=L();if(l.kind==='sor')return '';const t=T(),c=ptsCount(),k=c>=9?0:c>=6?1:2,ru=S.lg!=='kk';
+ return `<div class="sl-ptsum"><span>⭐ ${ru?'Мои баллы':'Менің балдарым'}: <b>${c} / 10</b></span><span class="level ${['hi','mid','lo'][k]}">${esc(t.levelN[k])}</span><span class="sl-hint" style="margin:0">${ru?'Баллы собраны по ходу урока; можно поправить в критериях ниже.':'Балдар сабақ барысында жиналды; төмендегі критерийлерде түзетуге болады.'}</span></div>`}
 function slCrit(l,t){const ru=S.lg!=='kk',x=slX(),sor=l.kind==='sor',cr=l.cr||[],o=ru?['','✓ да','◐ частично','✗ пока нет']:['','✓ иә','◐ жартылай','✗ әлі жоқ'];
  const rows=cr.map((c,i)=>{const a=x.c['cs'+i]||0,b=x.c['cp'+i]||0;return `<tr><th>${esc(c)}</th><td><button class="sl-cell" data-a="sl-cy-cs${i}-4">${a?esc(o[a]):'＋'}</button></td>${sor?'':`<td><button class="sl-cell" data-a="sl-cy-cp${i}-4">${b?esc(o[b]):'＋'}</button></td>`}</tr>`}).join('');
  return `<div class="sl-hint">${sor?(ru?'Сверьте работу с эталоном и отметьте каждый критерий.':'Жұмысты эталонмен салыстырып, әр критерийді белгілеңіз.'):(ru?'Сначала отметьте себя, затем партнёр читает вашу работу и отмечает свою оценку. Приём «Две звезды и одно пожелание».':'Алдымен өзіңізді белгілеңіз, содан кейін серіктес жұмысыңызды оқып, өз бағасын қояды. «Екі жұлдыз және бір тілек» тәсілі.')}</div>
@@ -3379,8 +3393,8 @@ function slRender(){
  const hd=(ty==='title'||ty==='hook'||ty==='goals')?'':'';
  const ov=document.getElementById('sl-root')||(()=>{const e=document.createElement('div');e.id='sl-root';e.className='sl-ov';$('#mroot').appendChild(e);return e})();
  const keep=ov.querySelector('.sl-body')?ov.querySelector('.sl-body').scrollTop:0;
- ov.innerHTML=`<div class="sl-top"><b class="sl-brand">${esc(l.t.length>46?l.t.slice(0,44)+'…':l.t)}</b><span class="sl-pgs">${dots}</span>${l.kind==='sor'?'':`<span class="sl-lvbar">${S.lg==='kk'?'Саты':'Ступень'}<span class="sl-seg">${[1,2,3].map(k=>`<button data-a="sl-lv-${k}" aria-pressed="${x.lv===k}">${k}</button>`).join('')}</span></span>`}<span class="sl-seg"><button data-a="sl-lg-ru" aria-pressed="${S.lg!=='kk'}">РУС</button><button data-a="sl-lg-kk" aria-pressed="${S.lg==='kk'}">ҚАЗ</button></span><button class="sl-btn" data-a="sl-sim">${S.lg==='kk'?'Симуляторлар':'Симуляторы'}</button><button class="sl-btn" data-a="close" title="${t.close}" aria-label="${t.close}">✕</button></div>
- ${slStBar(l,d,i)}<div class="sl-body" data-ty="${ty}">${ttl?`<h2 class="sl-h">${i+1}. ${esc(ttl)}${(()=>{const g=d.stg&&d.stg[i],s=g!=null?slStage(l,g):null;return s?`<span class="sl-stc">${S.lg==='kk'?'Кезең':'Этап'} ${g+1} · ${esc(s.tm)} ${S.lg==='kk'?'мин':'мин'}</span>`:''})()}</h2>`:''}${slMeta(ty)}${b}</div>
+ ov.innerHTML=`<div class="sl-top"><b class="sl-brand">${esc(l.t.length>46?l.t.slice(0,44)+'…':l.t)}</b><span class="sl-pgs">${dots}</span>${l.kind==='sor'?'':`<span class="sl-lvbar">${S.lg==='kk'?'Саты':'Ступень'}<span class="sl-seg">${[1,2,3].map(k=>`<button data-a="sl-lv-${k}" aria-pressed="${x.lv===k}">${k}</button>`).join('')}</span></span>`}${slPtTot()}<span class="sl-seg"><button data-a="sl-lg-ru" aria-pressed="${S.lg!=='kk'}">РУС</button><button data-a="sl-lg-kk" aria-pressed="${S.lg==='kk'}">ҚАЗ</button></span><button class="sl-btn" data-a="sl-sim">${S.lg==='kk'?'Симуляторлар':'Симуляторы'}</button><button class="sl-btn" data-a="close" title="${t.close}" aria-label="${t.close}">✕</button></div>
+ ${slStBar(l,d,i)}<div class="sl-body" data-ty="${ty}">${ttl?`<h2 class="sl-h">${i+1}. ${esc(ttl)}${(()=>{const g=d.stg&&d.stg[i],s=g!=null?slStage(l,g):null;return s?`<span class="sl-stc">${S.lg==='kk'?'Кезең':'Этап'} ${g+1} · ${esc(s.tm)} ${S.lg==='kk'?'мин':'мин'}</span>`:''})()}</h2>`:''}${slMeta(ty)}${ty==='crit'?slPtSum():''}${b}${slPts(ty)}</div>
  ${x.tn?slTn(ty,l,d,i):''}<div class="sl-bot"><button class="sl-btn" data-a="sl-prev" ${i===0?'disabled':''}>${t.prev}</button><span>${i+1} ${t.of} ${n}</span><button class="sl-btn${x.tn?' pri':''}" data-a="sl-tn">👩‍🏫 ${B('Учителю','Мұғалімге')}</button><button class="sl-btn pri" data-a="sl-next" ${i===n-1?'disabled':''}>${t.next}</button></div>`;
  const nb=ov.querySelector('.sl-body');if(nb&&keep&&ov.dataset.i==String(i))nb.scrollTop=keep;ov.dataset.i=i;slFit(ov,i);
 }
@@ -3394,6 +3408,8 @@ function slFit(ov,i){const b=ov.querySelector('.sl-body');if(!b)return;const x=s
 addEventListener('resize',()=>{try{Object.keys(SLS).forEach(k=>SLS[k].z={});if(MODAL==='slides')slRender()}catch(e){}});
 function openSlides(){if(!slD())return;slBack(false);MODAL='slides';$('#mroot').innerHTML='';slRender()}
 function slAct(a){
+ if(a==='sl-ptgo'){const d=slD(),c=d.types.indexOf('crit');if(c>=0){slX().i=c;slRender()}return}
+ if(a.startsWith('sl-pt-')){const tk=S.ticks[S.n]||(S.ticks[S.n]=[]),j=+a.slice(6);tk[j]=!tk[j];slRender();return}
  if(a==='sl-open'){openSlides();return}
  if(a==='sl-tn'){const q=slX();q.tn=!q.tn;slRender();return}
  if(a==='sl-sim'){MODAL=null;$('#mroot').innerHTML='';slBack(true);render();return}
@@ -3433,6 +3449,58 @@ document.addEventListener('keydown',e=>{if(MODAL!=='slides'||/INPUT|TEXTAREA|SEL
  else if(e.key==='ArrowLeft'||e.key==='PageUp'){const b=document.querySelector('[data-a="sl-prev"]:not([disabled])');if(b){e.preventDefault();b.click()}}});
 
 applyTheme();applyFs();render();
+</script>
+
+<script>
+/* Формулы дробью: «A/B» → числитель над знаменателем (HTML и SVG) */
+(function(){
+const SUP='⁰¹²³⁴⁵⁶⁷⁸⁹',SUB='₀₁₂₃₄₅₆₇₈₉';
+const GRP='\\((?:[^()]|\\([^()]*\\))*\\)';
+const LET='[A-Za-zΑ-Ωα-ω]';
+const OP='(?:\\|[^|\\s][^|]*\\||'+LET+'['+SUB+SUP+'\']*|\\d+(?:[,.]\\d+)?['+SUP+'⁻]*)';
+const TRIG='(?:sin|cos|tg|ctg)\\s?[α-ωΑ-Ω]';
+const ADJ='(?:'+GRP+'|'+LET+'['+SUB+']+['+SUP+']*)';
+const ATOM='(?:'+TRIG+'|'+GRP+'|'+OP+')';
+const NUM='(?:'+ATOM+'(?:\\s?[·×]\\s?'+ATOM+'|'+ADJ+')*)';
+const RE=new RegExp('(?<![A-Za-zА-Яа-яЁёӘәҒғҚқҢңӨөҰұҮүҺһІі0-9_₀-₉⁰-⁹.,/])('+NUM+')\\s?/\\s?('+ATOM+')(?![A-Za-zА-Яа-яЁёӘәҒғҚқҢңӨөҰұҮүҺһІі0-9₀-₉/])','g');
+function strip(s){if(s[0]==='('&&s[s.length-1]===')'){let d=0;for(let i=0;i<s.length;i++){if(s[i]==='(')d++;else if(s[i]===')'){d--;if(d===0&&i<s.length-1)return s}}return s.slice(1,-1).trim()}return s}
+function segs(str){const out=[];let last=0,m;RE.lastIndex=0;
+ while((m=RE.exec(str))){const n=m[1],d=m[2];if(/^[\d,.]+$/.test(n)&&/^[\d,.]+$/.test(d))continue;
+  if(m.index>last)out.push({s:str.slice(last,m.index)});out.push({n:strip(n),d:strip(d)});last=m.index+m[0].length}
+ if(!out.length)return null;if(last<str.length)out.push({s:str.slice(last)});return out}
+const SKIP='SCRIPT,STYLE,TEXTAREA,INPUT,SELECT,OPTION,TITLE,[contenteditable="true"],.frc,[data-nofrac]';
+function html(node){const sg=segs(node.nodeValue);if(!sg)return;const f=document.createDocumentFragment();
+ for(const x of sg){if(x.s!==undefined)f.appendChild(document.createTextNode(x.s));else{const s=document.createElement('span');s.className='frc';s.innerHTML='<span class="n"></span><span class="d"></span>';s.firstChild.textContent=x.n;s.lastChild.textContent=x.d;f.appendChild(s)}}
+ node.parentNode.replaceChild(f,node)}
+function svg(el){if(el.closest('[data-frac]'))return;if([...el.childNodes].some(c=>c.nodeType!==3))return;const str=el.textContent;if(str.indexOf('/')<0)return;const sg=segs(str);if(!sg)return;
+ const cs=getComputedStyle(el);const fs=parseFloat(cs.fontSize)||14,anc=cs.textAnchor,fill=cs.fill;
+ const x0=parseFloat(el.getAttribute('x'))||0,y0=parseFloat(el.getAttribute('y'))||0;
+ const g=document.createElementNS('http://www.w3.org/2000/svg','g');g.setAttribute('data-frac','1');
+ const tr=el.getAttribute('transform');if(tr)g.setAttribute('transform',tr);
+ const mk=(t,size)=>{const c=el.cloneNode(false);['x','y','dx','dy','transform','text-anchor'].forEach(a=>c.removeAttribute(a));c.style.textAnchor='start';if(size)c.style.fontSize=size+'px';c.textContent=t;g.appendChild(c);return c};
+ el.parentNode.insertBefore(g,el);const items=[];let W=0;const sm=fs*.95;
+ for(const x of sg){if(x.s!==undefined){const c=mk(x.s);const w=c.getComputedTextLength();items.push({c,w});W+=w}
+  else{const a=mk(x.n,sm),b=mk(x.d,sm);const w=Math.max(a.getComputedTextLength(),b.getComputedTextLength())+fs*.5;items.push({a,b,w});W+=w}}
+ if(!W){g.remove();return}
+ let x=anc==='middle'?x0-W/2:anc==='end'?x0-W:x0;const bar=y0-fs*.32;
+ for(const it of items){if(it.c){it.c.setAttribute('x',x);it.c.setAttribute('y',y0)}
+  else{const cx=x+it.w/2;for(const [e,yy] of [[it.a,bar-fs*.34],[it.b,bar+fs*.9]]){e.style.textAnchor='middle';e.setAttribute('x',cx);e.setAttribute('y',yy)}
+   const ln=document.createElementNS('http://www.w3.org/2000/svg','line');ln.setAttribute('x1',x+fs*.05);ln.setAttribute('x2',x+it.w-fs*.05);ln.setAttribute('y1',bar);ln.setAttribute('y2',bar);ln.setAttribute('stroke',fill);ln.setAttribute('stroke-width',Math.max(1,fs*.07));g.appendChild(ln)}
+  x+=it.w}
+ el.remove()}
+function scan(root){if(!root||!root.isConnected&&root!==document.body)return;
+ if(root.nodeType===3){if(root.nodeValue.includes('/')&&!(root.parentElement&&root.parentElement.closest(SKIP))&&!(root.parentElement&&root.parentElement.closest('svg')))html(root);return}
+ if(root.nodeType!==1||root.closest&&root.closest(SKIP))return;
+ const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.nodeValue.includes('/')&&!n.parentElement.closest(SKIP)&&!n.parentElement.closest('svg')?1:2});
+ const L=[];while(w.nextNode())L.push(w.currentNode);L.forEach(html);
+ root.querySelectorAll('svg text').forEach(t=>{try{svg(t)}catch(e){}});
+ if(root.matches&&root.matches('svg text'))try{svg(root)}catch(e){}}
+let Q=new Set(),T=0;
+function flush(){T=0;const q=[...Q];Q.clear();q.forEach(scan)}
+new MutationObserver(ms=>{for(const m of ms){if(m.type==='characterData')Q.add(m.target);else m.addedNodes.forEach(n=>Q.add(n))}if(!T)T=requestAnimationFrame(flush)}).observe(document.body,{childList:true,subtree:true,characterData:true});
+scan(document.body);
+window.FRAC=scan;
+})();
 </script>
 
 </body>
